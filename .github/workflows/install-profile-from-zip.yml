@@ -1,0 +1,49 @@
+name: Install GitHub Profile from ZIP
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "github-profile-final (4).zip"
+      - ".github/workflows/install-profile-from-zip.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  install-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Extract profile files
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f "github-profile-final (4).zip"
+          mkdir -p /tmp/profile-package
+          unzip -q "github-profile-final (4).zip" "github-profile-final/README.md" "github-profile-final/assets/*" -d /tmp/profile-package
+          test -s /tmp/profile-package/github-profile-final/README.md
+          test -d /tmp/profile-package/github-profile-final/assets
+
+      - name: Install README and assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          cp /tmp/profile-package/github-profile-final/README.md README.md
+          rm -rf assets
+          cp -R /tmp/profile-package/github-profile-final/assets assets
+          test -n "$(find assets -type f -print -quit)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets
+          git rm -f --ignore-unmatch "github-profile-final (4).zip"
+          if git diff --cached --quiet; then
+            echo "Profile files are already up to date."
+            exit 0
+          fi
+          git commit -m "Install 3D GitHub profile"
+          git push origin HEAD:main
