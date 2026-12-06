@@ -2,7 +2,9 @@
 
 <img src="./assets/hero.svg" alt="Sanket Baviskar — animated developer introduction" width="100%">
 
-**[🌐 Visit My Portfolio](https://sanketbaviskar.netlify.app/)** &nbsp; · &nbsp; **[LinkedIn](https://www.linkedin.com/in/sanketbaviskar/)** &nbsp; · &nbsp; **[GitHub](https://github.com/sanketkbaviskar)**
+**[🌐 Portfolio](https://sanketbaviskar.netlify.app/)** &nbsp; · &nbsp; **[📄 Download CV](https://github.com/sanketkbaviskar/resume/blob/main/Sanket_Baviskar_WordPress_Web_Developer_CV.pdf)** &nbsp; · &nbsp; **[✉️ Contact Me](https://sanketbaviskar.netlify.app/#contact)**
+
+**[LinkedIn](https://www.linkedin.com/in/sanketbaviskar/)** &nbsp; · &nbsp; **[GitHub](https://github.com/sanketkbaviskar)**
 
 </div>
 
@@ -49,6 +51,6 @@
 
 <div align="center">
 
-**[🌐 Portfolio](https://sanketbaviskar.netlify.app/) · [GitHub](https://github.com/sanketkbaviskar) · [LinkedIn](https://www.linkedin.com/in/sanketbaviskar/) · [WhatsApp](https://wa.me/917083705750)**
+**[🌐 Portfolio](https://sanketbaviskar.netlify.app/) · [📄 Resume](https://github.com/sanketkbaviskar/resume) · [✉️ Contact Form](https://sanketbaviskar.netlify.app/#contact) · [GitHub](https://github.com/sanketkbaviskar) · [LinkedIn](https://www.linkedin.com/in/sanketbaviskar/) · [WhatsApp](https://wa.me/917083705750)**
 
 </div>
