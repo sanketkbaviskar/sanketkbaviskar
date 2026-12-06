@@ -1,71 +1,90 @@
-# Sanket Baviskar
+<div align="center">
 
-**WordPress Developer | WooCommerce | PHP | Custom Themes & Plugins | Performance Optimization**
+<img src="./assets/hero.svg" alt="Sanket Baviskar — animated developer introduction with portrait and roles" width="100%">
 
-Pune, Maharashtra, India · [Portfolio](https://sanketbaviskar.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/sanketbaviskar/) · [WhatsApp](https://wa.me/917083705750)
+<p>
+  <a href="https://sanketbaviskar.netlify.app/">Portfolio</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/sanketbaviskar/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://github.com/sanketkbaviskar">GitHub</a> &nbsp; · &nbsp;
+  <a href="https://wa.me/917083705750">WhatsApp</a>
+</p>
+
+</div>
 
 ---
 
-## About
+<img src="./assets/about-header-3d.svg" alt="About me" width="100%">
 
-I’m a WordPress and WooCommerce developer with **2.5+ years of experience** and **40+ production websites delivered**. I build custom WordPress themes and plugins, develop e-commerce experiences, integrate third-party services, and improve website performance.
+I'm **Sanket Baviskar**, a WordPress and WooCommerce Developer based in **Pune, India**. I have **2.5+ years of experience** and have contributed to **40+ production websites** across business, solar, logistics, HR, financial services and e-commerce.
 
-My work spans business websites, solar and energy platforms, logistics, HR portals, financial services, and e-commerce. I focus on maintainable code, responsive interfaces, reliable integrations, and a smooth experience for both website visitors and administrators.
+I enjoy building custom WordPress themes and plugins, developing practical WooCommerce experiences, connecting websites with third-party services, and improving performance. My focus is on clean implementation, responsive user experiences and maintainable solutions.
 
-## Core Skills
+<img src="./assets/skills-3d.svg" alt="Technical skills" width="100%">
 
 - **WordPress:** Custom themes, custom plugins, Gutenberg, Elementor, Advanced Custom Fields (ACF)
-- **E-commerce:** WooCommerce, product and checkout customization, payment gateway integration
-- **Development:** PHP, JavaScript, jQuery, HTML5, CSS3
+- **E-commerce:** WooCommerce, product and checkout customization, payment integrations
+- **Languages:** PHP, JavaScript, jQuery, HTML5, CSS3
 - **Integrations:** REST APIs, Razorpay, PayPal, Odoo CRM
-- **Performance & Quality:** Core Web Vitals, speed optimization, SEO, website security
-- **Tools & Workflow:** Git, GitHub, Figma-to-WordPress implementation
+- **Performance:** Core Web Vitals, speed optimization, SEO and website security
+- **Workflow:** Git, GitHub, Figma-to-WordPress implementation
 
-## Selected Projects
+<img src="./assets/projects-3d.svg" alt="Selected projects" width="100%">
 
 ### [Alligator Solar](https://alligatorsolar.com/)
-WordPress platform for the solar and energy sector, with a solar calculator, AI assistant integration, and CRM-connected lead generation.
+Solar and energy website with a solar calculator, AI assistant integration and CRM-connected lead generation.
 
-**Technologies:** WordPress, PHP, JavaScript, Figma
+*WordPress · PHP · JavaScript · Figma*
 
 ### [U3 Infotech](https://www.u3infotech.com/)
-IT services website featuring custom UI implementation, an AI assistant, and career/CRM functionality.
+IT services website with custom UI implementation, an AI assistant and career/CRM functionality.
 
-**Technologies:** WordPress, PHP, Figma, CRM
+*WordPress · PHP · Figma · CRM*
 
 ### [Advisors360](https://advisors360.co/)
-Financial services website with advisory tools, consultation scheduling, and a client portal.
+Financial services website with advisory tools, consultation scheduling and a client portal.
 
-**Technologies:** WordPress, PHP, HTML5, CSS3
+*WordPress · PHP · HTML5 · CSS3*
 
 ### [CVLOG International](https://cvloginternational.com/)
-Logistics website with multi-service pages, enquiry forms, and lead-management functionality.
+Logistics website with multi-service pages, enquiry forms and lead-management functionality.
 
-**Technologies:** WordPress, PHP, HTML5
+*WordPress · PHP · HTML5*
 
 ### [Talensetu](https://talensetu.com/)
-HR and staffing platform with a job board, candidate applications, and hiring-management functionality.
+HR and staffing platform with a job board, candidate applications and hiring-management functionality.
 
-**Technologies:** WordPress, PHP, JavaScript
+*WordPress · PHP · JavaScript*
 
 ### [The Aroma Aisle](https://thearomaaisle.com/)
-E-commerce experience involving product layouts, payment integrations, and CRM/SEO work across WordPress, WooCommerce, and Shopify.
+E-commerce work across WordPress, WooCommerce and Shopify, including product layouts, payment integrations and CRM/SEO.
 
-**Technologies:** WordPress, WooCommerce, Shopify, PayPal
+*WordPress · WooCommerce · Shopify · PayPal*
 
-## What I Bring to a Team
+<img src="./assets/experience-3d.svg" alt="Experience and approach" width="100%">
 
-- Build custom WordPress functionality instead of relying only on off-the-shelf solutions.
-- Turn Figma designs into responsive, maintainable WordPress pages.
-- Connect websites with payment gateways, APIs, and CRM systems.
-- Improve loading speed, Core Web Vitals, usability, and site reliability.
-- Communicate clearly and focus on practical outcomes for the business.
+- Delivered and contributed to **40+ live websites**.
+- Build custom themes, plugins and tailored WordPress functionality.
+- Turn design files into responsive, maintainable WordPress pages.
+- Integrate payment gateways, REST APIs and CRM systems.
+- Improve website speed, usability, security and ongoing reliability.
 
-## Let's Connect
+<img src="./assets/snake-header-3d.svg" alt="GitHub contribution activity" width="100%">
 
-I’m interested in WordPress and WooCommerce development opportunities, challenging website builds, and useful integrations.
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanketkbaviskar/sanketkbaviskar/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/sanketkbaviskar/sanketkbaviskar/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" width="100%">
+  </picture>
+</div>
 
-- **Portfolio:** https://sanketbaviskar.netlify.app/
-- **LinkedIn:** https://www.linkedin.com/in/sanketbaviskar/
-- **WhatsApp:** https://wa.me/917083705750
-- **GitHub:** https://github.com/sanketkbaviskar
+<img src="./assets/connect-header-3d.svg" alt="Connect with me" width="100%">
+
+<div align="center">
+
+I'm interested in WordPress and WooCommerce development opportunities, challenging website builds and useful integrations.
+
+**[Portfolio](https://sanketbaviskar.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/sanketbaviskar/) · [GitHub](https://github.com/sanketkbaviskar) · [WhatsApp](https://wa.me/917083705750)**
+
+<img src="./assets/footer-3d.svg" alt="Fast, secure and conversion-focused development" width="100%">
+
+</div>
