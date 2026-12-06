@@ -18,19 +18,13 @@
 
 <img src="./assets/stack.svg" alt="Technology Orbit — WordPress, PHP, JavaScript, WooCommerce, Elementor, CSS, jQuery, MySQL, Git, Figma, Razorpay, PayPal and Odoo CRM" width="100%">
 
-<img src="./assets/highlights-3d.svg" alt="Professional Highlights — animated 3D section banner" width="100%">
+## ✨ Professional Highlights
 
-- **40+ production websites** across e-commerce, education, IT services, finance and logistics.
-- Custom WordPress themes, plugins and tailored website functionality.
-- WooCommerce development and payment/CRM integrations.
-- Focus on responsive implementation, performance, SEO and website security.
+<img src="./assets/professional-highlights-visual.svg" alt="3D professional highlights visual showing 40+ websites delivered, 2.5+ years of experience, custom builds, integrations, performance and responsive experiences" width="100%">
 
-<img src="./assets/services-solutions-3d.svg" alt="Services and Solutions — animated 3D section banner" width="100%">
+## 🛠️ Services & Solutions
 
-- **Custom WordPress Development:** Theme and plugin development, Gutenberg, Elementor and ACF implementation.
-- **WooCommerce Development:** Store setup, product/checkout customization and e-commerce functionality.
-- **API & CRM Integrations:** REST APIs, Razorpay, PayPal and Odoo CRM connections.
-- **Performance & Site Care:** Core Web Vitals, speed improvements, SEO, security and maintenance.
+<img src="./assets/services-solutions-visual.svg" alt="3D services illustration showing custom WordPress development, WooCommerce stores, API and CRM integrations, performance, SEO and security" width="100%">
 
 ## 🪪 Identity Card
 
