@@ -14,6 +14,20 @@
 
 <img src="./assets/stack.svg" alt="Technology Orbit — WordPress, PHP, JavaScript, WooCommerce, Elementor, CSS, jQuery, MySQL, Git, Figma, Razorpay, PayPal and Odoo CRM" width="100%">
 
+<img src="./assets/highlights-3d.svg" alt="Professional Highlights" width="100%">
+
+- **40+ production websites** across e-commerce, education, IT services, finance and logistics.
+- Custom WordPress themes, plugins and tailored website functionality.
+- WooCommerce development and payment/CRM integrations.
+- Focus on responsive implementation, performance, SEO and website security.
+
+## Services & Solutions
+
+- **Custom WordPress Development:** Theme and plugin development, Gutenberg, Elementor and ACF implementation.
+- **WooCommerce Development:** Store setup, product/checkout customization and e-commerce functionality.
+- **API & CRM Integrations:** REST APIs, Razorpay, PayPal and Odoo CRM connections.
+- **Performance & Site Care:** Core Web Vitals, speed improvements, SEO, security and maintenance.
+
 <img src="./assets/identity-header-3d.svg" alt="Identity Card" width="100%">
 
 <img src="./assets/id-dashboard.svg" alt="Sanket Baviskar developer identity card, experience and GitHub snapshot" width="100%">
