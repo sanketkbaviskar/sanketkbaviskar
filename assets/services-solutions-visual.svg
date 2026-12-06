@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="s-title s-desc">
+<title id="s-title">Services and Solutions — WordPress development capabilities</title>
+<desc id="s-desc">A 3D isometric illustration of four development services: custom WordPress themes and plugins, WooCommerce stores, API and CRM integrations, and performance and security optimization.</desc>
+<defs>
+  <linearGradient id="s-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a36"/><stop offset="1" stop-color="#090d1a"/></linearGradient>
+  <linearGradient id="s-top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b7a6ff"/><stop offset="1" stop-color="#6754dc"/></linearGradient>
+  <linearGradient id="s-left" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5e4bcb"/><stop offset="1" stop-color="#29245e"/></linearGradient>
+  <linearGradient id="s-right" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5de2f4"/><stop offset="1" stop-color="#12627b"/></linearGradient>
+  <linearGradient id="s-accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  <filter id="s-glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="s-shadow"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="1000" height="340" rx="20" fill="url(#s-bg)"/>
+<path d="M30 294H970" stroke="#6475be" stroke-opacity=".45"/>
+<ellipse cx="500" cy="274" rx="170" ry="20" fill="#22d3ee" opacity=".11" filter="url(#s-shadow)"/>
+<!-- central isometric development hub -->
+<g>
+  <path d="M500 38L672 124L500 211L328 124Z" fill="#1c2850" stroke="url(#s-accent)" stroke-width="2"/>
+  <path d="M328 124L500 211V287L328 201Z" fill="url(#s-left)" stroke="#8b7cf6" stroke-opacity=".8"/>
+  <path d="M672 124L500 211V287L672 201Z" fill="url(#s-right)" stroke="#22d3ee" stroke-opacity=".8"/>
+  <path d="M500 38L672 124L500 211L328 124Z" fill="url(#s-top)" fill-opacity=".23"/>
+  <!-- coding terminal on top -->
+  <path d="M417 111L500 70L583 111L500 153Z" fill="#101a34" stroke="#b8b0ff" stroke-width="1.6"/>
+  <path d="M449 111L478 96L489 102L471 111L489 120L478 126Z" fill="#67e8f9"/>
+  <path d="M512 126L530 96L541 101L523 131Z" fill="#c4b5fd"/>
+  <path d="M551 111L523 96L512 102L530 111L512 120L523 126Z" fill="#67e8f9"/>
+  <path d="M500 153V211" stroke="#dbeafe" stroke-opacity=".4"/>
+  <circle cx="500" cy="38" r="6" fill="#67e8f9" filter="url(#s-glow)"/>
+  <circle cx="328" cy="124" r="4" fill="#a78bfa" filter="url(#s-glow)"/>
+  <circle cx="672" cy="124" r="4" fill="#67e8f9" filter="url(#s-glow)"/>
+</g>
+<!-- orbit paths and four service feature markers -->
+<g fill="none" stroke="url(#s-accent)" stroke-width="1.6" stroke-dasharray="5 6" opacity=".72">
+  <path d="M328 124L175 80L96 112"/>
+  <path d="M672 124L825 80L904 112"/>
+  <path d="M390 179L242 243L120 250"/>
+  <path d="M610 179L758 243L880 250"/>
+</g>
+<!-- custom themes and plugins icon -->
+<g transform="translate(70 35)">
+  <path d="M55 4L96 25L55 46L14 25Z" fill="url(#s-top)" stroke="#c4b5fd"/>
+  <path d="M14 25L55 46V86L14 65Z" fill="url(#s-left)" stroke="#8b7cf6"/>
+  <path d="M96 25L55 46V86L96 65Z" fill="url(#s-right)" stroke="#67e8f9"/>
+  <path d="M37 27L47 22L56 27L46 32Z" fill="#e0e7ff"/>
+  <path d="M35 41L35 61L47 67V47Z" fill="#67e8f9" opacity=".9"/>
+  <path d="M61 48L78 40V58L61 67Z" fill="#c4b5fd"/>
+  <text x="55" y="110" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" fill="#f8fafc" letter-spacing="1">CUSTOM WORDPRESS</text>
+  <text x="55" y="127" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#a5b4fc">THEMES &amp; PLUGINS</text>
+</g>
+<!-- WooCommerce icon -->
+<g transform="translate(805 35)">
+  <path d="M55 4L96 25L55 46L14 25Z" fill="url(#s-top)" stroke="#c4b5fd"/>
+  <path d="M14 25L55 46V86L14 65Z" fill="url(#s-left)" stroke="#8b7cf6"/>
+  <path d="M96 25L55 46V86L96 65Z" fill="url(#s-right)" stroke="#67e8f9"/>
+  <path d="M35 29H75L70 59H40Z" fill="#102039" stroke="#67e8f9" stroke-width="2"/>
+  <path d="M43 29C43 16 67 16 67 29" fill="none" stroke="#e0e7ff" stroke-width="3"/>
+  <circle cx="47" cy="65" r="3" fill="#67e8f9"/><circle cx="67" cy="65" r="3" fill="#67e8f9"/>
+  <text x="55" y="110" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" fill="#f8fafc" letter-spacing="1">WOOCOMMERCE</text>
+  <text x="55" y="127" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#a5b4fc">STORES &amp; CHECKOUT</text>
+</g>
+<!-- API and CRM icon -->
+<g transform="translate(90 205)">
+  <path d="M30 10L58 25L30 40L2 25Z" fill="url(#s-top)" stroke="#c4b5fd"/>
+  <path d="M2 25L30 40V69L2 54Z" fill="url(#s-left)" stroke="#8b7cf6"/>
+  <path d="M58 25L30 40V69L58 54Z" fill="url(#s-right)" stroke="#67e8f9"/>
+  <circle cx="30" cy="27" r="8" fill="#101a34" stroke="#67e8f9" stroke-width="2"/>
+  <circle cx="12" cy="48" r="5" fill="#c4b5fd"/><circle cx="48" cy="48" r="5" fill="#67e8f9"/>
+  <path d="M25 33L15 44M35 33L45 44" stroke="#e0e7ff" stroke-width="2"/>
+  <text x="82" y="32" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" fill="#f8fafc" letter-spacing="1">API &amp; CRM</text>
+  <text x="82" y="49" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#a5b4fc">REST · RAZORPAY · ODOO</text>
+</g>
+<!-- Performance and security icon -->
+<g transform="translate(770 205)">
+  <path d="M30 10L58 25L30 40L2 25Z" fill="url(#s-top)" stroke="#c4b5fd"/>
+  <path d="M2 25L30 40V69L2 54Z" fill="url(#s-left)" stroke="#8b7cf6"/>
+  <path d="M58 25L30 40V69L58 54Z" fill="url(#s-right)" stroke="#67e8f9"/>
+  <path d="M30 18L43 24V35C43 45 36 51 30 54C24 51 17 45 17 35V24Z" fill="#101a34" stroke="#67e8f9" stroke-width="2"/>
+  <path d="M22 35L28 41L39 28" fill="none" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="82" y="32" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" fill="#f8fafc" letter-spacing="1">PERFORMANCE</text>
+  <text x="82" y="49" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#a5b4fc">SPEED · SEO · SECURITY</text>
+</g>
+</svg>
